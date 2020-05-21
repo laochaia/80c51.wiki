@@ -1,0 +1,11 @@
+Welcome to the 80c51 wiki!
+when  you see the words,maybe can"t understand my ideas.
+功能
+将温度传感器的读数，显示在数码管上，显示在1206液晶上
+准备 
+字库，数码管编码表
+1206液晶说明书
+步骤 
+驱动数码管
+驱动液晶
+将传感器连接
